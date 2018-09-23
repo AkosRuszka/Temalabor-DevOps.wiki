@@ -7,4 +7,6 @@ _Totál értelmetlen..._
 * [Meerkat](https://www.youtube.com/watch?v=uWrrQ184I9g&t=1s)
 
 ***
-![ShowYourCode](https://quotefancy.com/media/wallpaper/1600x900/1705787-Linus-Torvalds-Quote-Talk-is-cheap-Show-me-the-code.jpg)
+![ShowYourCode](https://sd.keepcalm-o-matic.co.uk/i/keep-calm-and-show-me-your-code.png)
+
+A netovább... képet ide...
