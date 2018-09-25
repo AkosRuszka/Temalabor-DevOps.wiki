@@ -1,4 +1,4 @@
-# Git parancsok saját leírása. Nem teljes körű parancslista!
+### Git parancsok saját leírása. Nem teljes körű parancslista!
 A git parancsok működésének megértéséhez a [Git](https://git-scm.com/docs) dokumentációját illetve a [Github](https://try.github.io/) erre létrehozott oldalát használtam.
 ***
 `git checkout <branchNév>` - aktuális branch váltás.
