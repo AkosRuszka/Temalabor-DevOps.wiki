@@ -1,1 +1,1 @@
-Created by AkosRuszka
+Készítette: Ruszkabányai Ákos
